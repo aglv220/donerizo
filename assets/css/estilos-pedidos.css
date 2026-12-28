@@ -1,0 +1,59 @@
+/****** CSS - PAGINA DE PEDIDOS ******/
+
+.s_pedidos {
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.titulo_seccion {
+  animation: moveto_left 1s;
+}
+
+.tabla_pedidos tbody td span {
+  border-radius: 20px;
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+  padding-left: 0.7rem;
+  padding-right: 0.7rem;
+  color: black;
+  font-weight: bold;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.tabla_pedidos tbody td:first-child span {
+  background-color: rgba(255, 255, 0, 0.941);
+}
+
+.tabla_pedidos tbody td:last-child span.estado-enviado {
+  background-color: rgba(0, 125, 29, 0.941);
+  color: #fff;
+}
+
+.tabla_pedidos tbody td:last-child span.estado-preparando {
+  background-color: rgba(2, 103, 137, 0.941);
+  color: #fff;
+}
+
+.tabla_pedidos tbody td:last-child span.estado-en-proceso {
+  background-color: rgba(196, 121, 0, 0.941);
+  color: #fff;
+}
+
+.tabla_pedidos tbody td:last-child span.estado-entregado {
+  background-color: rgb(24 163 157 / 94%);
+  color: #fff;
+}
+
+.tabla_pedidos tbody td:last-child span.estado-cancelado {
+  background-color: rgb(197 4 4 / 94%);
+  color: #fff;
+}
+
+.tabla_pedidos tbody td:last-child span.estado-confirmado {
+  background-color: rgba(2, 27, 165, 0.94);
+  color: #fff;
+}
+
+.caja-enlace {
+  margin-bottom: 2rem;
+  animation: moveto_left 1s;
+}

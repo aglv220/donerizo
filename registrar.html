@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registrar Usuario</title>
+
+    <!-- HOJA DE ESTILOS - ANIMACIONES DE LA WEB -->
+    <link rel="stylesheet" href="assets/css/animaciones-web.css">
+
+    <!-- HOJA DE ESTILOS - CSS GLOBAL PARA TODAS LAS PAGINAS -->
+    <link rel="stylesheet" href="assets/css/estilos-globales.css">
+
+    <!-- HOJA DE ESTILOS - CSS DE LA PÁGINA DE LOGIN -->
+    <link rel="stylesheet" href="assets/css/estilos-login.css">
+
+    <!-- HOJA DE ESTILOS - CSS DE LA PÁGINA DE REGISTRO -->
+    <link rel="stylesheet" href="assets/css/estilos-register.css">
+
+    <!-- HOJA DE ESTILOS - CSS PARA RESPONSIVIDAD DE LA WEB -->
+    <link rel="stylesheet" href="assets/css/responsive-web.css">
+
+    <!-- HOJA DE ESTILOS - PAQUETE ADICIONAL DE ICONOS -->
+    <link rel="stylesheet" href="assets/css/icons.min.css">
+
+    <!-- FAVICON DE LA WEB -->
+    <link rel="shortcut icon" href="assets/media/favicons/favicon-oficial.png" type="image/x-icon">
+
+    <!-- FONT AWESOME - PAQUETE DE ICONOS SVG -->
+    <script src="https://kit.fontawesome.com/aa763a1e2c.js" crossorigin="anonymous"></script>
+
+    <!-- SCRIPT DE VALIDACION DE CARACTERES -->
+    <script src="assets/js/funciones-validacion.js"></script>
+
+</head>
+
+<body>
+
+    <div class="contenedor_register">
+
+        <div class="caja_register">
+
+            <form id="frm-registrar" method="post" class="form-caja">
+
+                <div class="imagen_caja">
+                    <img src="assets/media/logos/logo-erizo-version-5.png" alt="">
+                </div>
+
+                <h2 class="titulo_caja">Crea una nueva cuenta</h2>
+
+                <input type="hidden" name="ACTION_CONTROLLER" value="guardar_usuario">
+
+                <div class="input_caja_register">
+                    <label>Tipo de documento</label>
+                    <select id="cbo-tipodoc" name="select-tipodoc" onchange="validar_tipodoc()">
+                        <option value="1">Documento Nacional de Identidad</option>
+                        <option value="2">Carnet de Extranjería</option>
+                    </select>
+                </div>
+
+                <div class="input_caja_register">
+                    <label>Nro. de documento</label>
+                    <input type="text" id="txt-documento" name="input-nrodoc" placeholder="Ingrese su número de documento"
+                        onkeypress="return solo_numeros_int(event);" maxlength="8" value="24579756">
+                </div>
+
+                <div class="input_caja_register">
+                    <label>Nombres</label>
+                    <input type="text" id="txt-nombres" name="input-nombres" placeholder="Ingrese sus nombres"
+                        onkeypress="return solo_texto(event);" value="Andy Ruben">
+                </div>
+
+                <div class="input_caja_register">
+                    <label>Apellidos</label>
+                    <input type="text" id="txt-apellidos" name="input-apellidos" placeholder="Ingrese sus apellidos"
+                        onkeypress="return solo_texto(event);" value="Atoche Villarica">
+                </div>
+
+                <div class="input_caja_register">
+                    <label>Correo electrónico</label>
+                    <input type="email" id="txt-correo" name="input-correo" placeholder="Ingrese su correo electrónico"
+                        onkeypress="return validar_correo(event);" value="atoche.villa@gmail.com">
+                </div>
+
+                <div class="input_caja_register">
+                    <label>Celular</label>
+                    <input type="phone" id="txt-celular" name="input-celular" placeholder="Ingrese su celular"
+                        onkeypress="return solo_numeros_int(event);" maxlength="9" value="956899615">
+                </div>
+
+                <div class="input_caja_register">
+                    <label>Dirección</label>
+                    <input type="text" id="txt-direccion" name="input-direccion" placeholder="Ingrese su direccion"
+                        onkeypress="return solo_texto_numeros(event);" value="Calle salomón 167 urb 7 de mayo">
+                </div>
+
+                <div class="input_caja_register">
+                    <label>Contraseña</label>
+                    <input type="password" id="txt-password" name="input-password" placeholder="Ingrese su contraseña"
+                        onkeypress="return validar_password(event);" minlength="8" maxlength="20" value="Qwerty2026">
+                </div>
+
+                <div class="input_caja_register">
+                    <label>Confirmar contraseña</label>
+                    <input type="password" id="txt-password-c" name="input-password-c" placeholder="Ingrese su contraseña"
+                        onkeypress="return validar_password(event);" minlength="8" maxlength="20" value="Qwerty2026">
+                </div>
+
+                <div class="input_caja_login">
+
+                    <button type="button" id="btn-registrar" class="boton_caja" onclick="validar_inputs()">
+                        <i class="fa fa-pencil-square-o"></i> Registrarse
+                    </button>
+
+                </div>
+
+                <div class="enlaces_caja">
+                    <a href="login.html"><i class="fa fa-arrow-left"></i> Regresar al Login</a>
+                </div>
+
+                <div class="modal" id="modal-footer">
+                    <div class="modal-contenido">
+                        <span class="icon-close" onclick="cerrarModal('modal-footer')">&times;</span>
+                        <center>
+                            <img id="imagen-modal" src="assets/media/images/img-personaje-question.png"
+                                alt="Imagen del personaje" class="anim-movetodown-03s">
+                        </center>
+                        <h1 id="titulo-modal" class="text-color-red text-center anim-movetoup-03s">¡ERROR!</h1>
+                        <p id="texto-modal" class="anim-movetoup-03s"></p>
+                        <center>
+                            <span id="btnclose-modal" onclick="cerrarModal('modal-footer')"
+                                class="cerrar anim-opacityg-05s">&times; Cerrar</span>
+                        </center>
+                    </div>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+</body>
+
+<!-- FUNCIONES JS GLOBALES -->
+<script src="assets/js/funciones-globales.js"></script>
+
+<!-- FUNCIONES JS DE PAGINA REGISTRAR -->
+<script src="assets/js/pages/funciones-registrar.js"></script>
+
+</html>

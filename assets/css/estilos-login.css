@@ -1,0 +1,89 @@
+/****** CSS - PAGINA LOGIN ******/
+
+/*** ESTILOS DE COMPONENTES HTML ***/
+
+body {
+    background-image: url('../../assets/media/wallpapers/fondo-login.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: auto;
+}
+
+/*** CONTENEDOR LOGIN ***/
+
+.contenedor_login {
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-template-areas:
+        ". . ."
+        ". box_login ."
+        ". . .";
+}
+
+.caja_login {
+    grid-area: box_login;
+    background: #027ced;
+    background: radial-gradient(circle, rgba(0, 130, 252, 0.8) 0%, rgba(0, 170, 217, 0.8) 50%, rgba(0, 159, 180, 0.8) 100%);
+    color: #fff;
+    border-radius: 25px;
+    margin-top: -10.6rem;
+    animation: moveto_up 1s;
+}
+
+.contenedor_login .imagen_caja img{
+    max-width: 120px;
+}
+
+.contenedor_login .titulo_caja {
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.input_caja_login {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.input_caja_login input {
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 300;
+    font-size: 0.9rem;
+    min-height: 35px;
+    min-width: 280px;
+    border: none;
+}
+
+.input_caja_login input::placeholder {
+    text-align: center;
+    font-weight: 300;
+    font-size: 0.9rem;
+    color: rgba(1, 1, 1, 0.6);
+}
+
+.contenedor_login .boton_caja {
+    border: 0.1rem solid #00a478;
+    background-color: #0242c3;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #fff;
+    text-decoration: none;
+    transition: all 1s;
+    min-width: 280px;
+    text-align: center;
+    height: 40px;
+}
+
+.contenedor_login .boton_caja:hover {
+    border: 0.1rem solid #fff;
+    background-color: #005dba;
+}

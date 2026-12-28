@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Pedido</title>
+
+    <!-- HOJA DE ESTILOS - ANIMACIONES DE LA WEB -->
+    <link rel="stylesheet" href="assets/css/animaciones-web.css">
+
+    <!-- HOJA DE ESTILOS - CSS GLOBAL PARA TODAS LAS PAGINAS -->
+    <link rel="stylesheet" href="assets/css/estilos-globales.css">
+
+    <!-- HOJA DE ESTILOS - CSS DE LA PÁGINA PRINCIPAL -->
+    <link rel="stylesheet" href="assets/css/estilos-index.css">
+
+    <!-- HOJA DE ESTILOS - CSS DE PÁGINA PEDIDOS -->
+    <link rel="stylesheet" href="assets/css/estilos-frm-pedido.css">
+
+    <!-- HOJA DE ESTILOS - CSS PARA RESPONSIVIDAD DE LA WEB -->
+    <link rel="stylesheet" href="assets/css/responsive-web.css">
+
+    <!-- HOJA DE ESTILOS - PAQUETE ADICIONAL DE ICONOS -->
+    <link rel="stylesheet" href="assets/css/icons.min.css">
+
+    <!-- FAVICON DE LA WEB -->
+    <link rel="shortcut icon" href="assets/media/favicons/favicon-oficial.png" type="image/x-icon">
+
+    <!-- FONT AWESOME - PAQUETE DE ICONOS SVG -->
+    <script src="https://kit.fontawesome.com/aa763a1e2c.js" crossorigin="anonymous"></script>
+
+    <!-- SCRIPT DE VALIDACION DE CARACTERES -->
+    <script src="assets/js/funciones-validacion.js"></script>
+</head>
+
+<header class="header_web">
+
+    <div class="barra_superior">
+
+        <div class="seccion_img_superior">
+
+            <a href="index.html">
+                <img src="assets/media/logos/logo-erizo-version-1.png" alt="Logo de la empresa">
+            </a>
+
+        </div>
+
+        <div class="seccion_txt_superior">
+
+            <h1 class="titulo_superior"><i class="mdi mdi-silverware-variant"></i> Don Erizo</h1>
+
+        </div>
+
+        <nav class="navbar-rsp">
+            <div class="menu-icon rsp-fonttype-1" onclick="toggle_menuresp()">
+                ☰
+            </div>
+        </nav>
+
+    </div>
+
+    <!-- LISTA DE NAVEGACION RESPONSIVA OCULTA -->
+    <ul class="menu-hidden-rsp">
+        <li>
+            <a href="menu.html"><i class="fa fa-newspaper-o"></i> Menú</a>
+        </li>
+        <li>
+            <a href="form_pedido.html"><i class="fa fa-cart-plus"></i> Nuevo pedido</a>
+        </li>
+        <li>
+            <a href="ofertas.html"><i class="fa fa-tags"></i> Ofertas</a>
+        </li>
+        <li>
+            <a href="pedidos.html"><i class="fa fa-cubes"></i> Mis pedidos</a>
+        </li>
+        <li>
+            <a href="login.html"><i class="fa fa-user"></i> Login</a>
+        </li>
+    </ul>
+
+    <!-- NAVEGACION PRINCIPAL DE LA WEB -->
+    <div class="navegacion_web">
+        <a class="enlace_web" href="menu.html"><i class="fa fa-newspaper-o"></i> Menú</a>
+        <a class="enlace_web" href="form_pedido.html"><i class="fa fa-cart-plus"></i> Nuevo pedido</a>
+        <a class="enlace_web" href="ofertas.html"><i class="fa fa-tags"></i> Ofertas</a>
+        <a class="enlace_web" href="pedidos.html"><i class="fa fa-cubes"></i> Mis pedidos</a>
+        <a class="enlace_web" href="login.html"><i class="fa fa-user"></i> Login</a>
+    </div>
+
+</header>
+
+<body>
+
+    <div class="contenedor-body">
+
+        <!-- SECCIÓN DE CARGA Y CONFIRMACIÓN DE PEDIDOS -->
+
+        <section class="s_loadpedidos anim-movetoup">
+
+            <h2 class="titulo_seccion text-color-dark">Verificación de pedido</h2>
+
+            <form action="">
+
+                <div class="form-section">
+
+                    <div class="form-column">
+
+                        <div class="input_form">
+                            <h4 class="t-underline">Información del cliente</h4>
+                        </div>
+
+                    </div>
+
+                    <div class="grilla grilla-gap-0 grilla-3-col margin-l-1 margin-r-1">
+                        <div class="grilla-input">
+                            <label id="lbl-nomcomp" class="txt-size-1_1rem f-w-bold"></label>
+                        </div>
+
+                        <div class="grilla-input">
+                            <label id="lbl-direcci" class="txt-size-1_1rem f-w-bold"></label>
+                        </div>
+
+                        <div class="grilla-input">
+                            <label id="lbl-celular" class="txt-size-1_1rem f-w-bold"></label>
+                        </div>
+                    </div>
+
+                    <div class="form-column">
+
+                        <div class="input_form">
+                            <h4 class="t-underline">Información del pedido</h4>
+                        </div>
+
+                    </div>
+
+                    <div class="grilla grilla-gap-0 grilla-2-col margin-l-1 margin-r-1">
+                        <div class="grilla-input">
+                            <label id="lbl-canttotal" class="txt-size-1_1rem f-w-bold"></label>
+                        </div>
+
+                        <div class="grilla-input">
+                            <label id="lbl-montototal" class="txt-size-1_1rem f-w-bold"></label>
+                        </div>
+                    </div>
+
+                    <div class="form-column">
+
+                        <div class="input_form">
+                            <h4 class="t-underline">Platos agregados</h4>
+                        </div>
+
+                    </div>
+
+                    <div id="ctn-confirm-pedido" class="grilla grilla-1-col">
+
+                    </div>
+
+                    <div class="grilla grilla-gap-0 grilla-2-col">
+
+                        <div class="grilla-input">
+                            <button id="btn-cancelar" type="button" class="enlace_btn" onclick="cancelar_pedido()">
+                                <i class="fa fa-ban" aria-hidden="true"></i>
+                                Cancelar pedido
+                            </button>
+                        </div>
+
+                        <div class="grilla-input">
+                            <button id="btn-confirmar" type="button" onclick="confirmar_pedido()"><i class="fa fa-check"
+                                    aria-hidden="true"></i>
+                                Confirmar pedido
+                            </button>
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- SECCIÓN DE FORMULARIO DE PEDIDOS -->
+
+        <section class="s_frmpedidos">
+
+            <h2 class="titulo_seccion text-color-dark">Registro de nuevo pedido</h2>
+
+            <form action="">
+
+                <div class="form-section">
+
+                    <div class="form-column">
+
+                        <div class="input_form">
+                            <h4>Datos personales</h4>
+                        </div>
+
+                    </div>
+
+                    <div class="grilla grilla-gap-0 grilla-3-col margin-l-1 margin-r-1">
+                        <div class="grilla-input">
+                            <label class="txt-size-1_1rem">Nombre completo</label>
+                            <input id="txt-nomcompleto" type="text" placeholder="Ingrese sus nombres"
+                                onkeypress="return solo_texto(event);" value="Guillermo Salas Linares">
+                        </div>
+
+                        <div class="grilla-input">
+                            <label class="txt-size-1_1rem">Dirección</label>
+                            <input id="txt-direccion" type="text" placeholder="Ingrese su dirección"
+                                onkeypress="return solo_texto_numeros(event);" value="Pasaje las beronas 887">
+                        </div>
+
+                        <div class="grilla-input">
+                            <label class="txt-size-1_1rem">Celular</label>
+                            <input id="txt-celular" type="phone" placeholder="Ingrese su celular"
+                                onkeypress="return solo_numeros_int(event);" maxlength="9" value="995645264">
+                        </div>
+
+                        <div class="grilla-input">
+                            <label class="txt-size-1_1rem">Celular</label>
+                            <select id="cbo-tipoentreg">
+                                <option value="0">Delivery</option>
+                                <option value="1">Recojo en tienda</option>
+                            </select>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="form-section margin-t-2">
+
+                    <div class="form-column">
+
+                        <div class="input_form">
+                            <h4>Datos del pedido</h4>
+                        </div>
+
+                    </div>
+
+                    <div class="grilla grilla-gap-0 grilla-3-col margin-l-1 margin-r-1">
+                        <div class="grilla-input">
+                            <label class="txt-size-1_1rem">Buscar plato por nombre</label>
+                            <input type="text" id="txt-nomplato" placeholder="Ingrese un nombre"
+                                onkeypress="return solo_texto(event);">
+                        </div>
+                        <div class="grilla-input">
+                            <label class="txt-size-1_1rem">Buscar plato por descripción</label>
+                            <input type="text" id="txt-desplato" placeholder="Ingrese una descripción"
+                                onkeypress="return solo_texto(event);">
+                        </div>
+                        <div class="grilla-input">
+                            <button id="btn-filter" type="button" class="button-yellow" onclick="filtrar_platos()"><i
+                                    class="fa fa-search" aria-hidden="true"></i>
+                                Buscar platos</button>
+                        </div>
+                    </div>
+
+                    <div class="imagen-responsiva">
+                        <img class="imgsrc-searching d-none anim-opacityg-075s" alt="Buscando...">
+                    </div>
+
+                    <table class="tabla_moderna tabla_frmpedido text-color-gray">
+                        <thead>
+                            <tr>
+                                <th>Selección del plato <i class="fa fa-sort" aria-hidden="true"></i></th>
+                                <th>Descripción <i class="fa fa-sort" aria-hidden="true"></i></th>
+                                <th>Precio <i class="fa fa-sort" aria-hidden="true"></i></th>
+                                <th>Cantidad <i class="fa fa-sort" aria-hidden="true"></i></th>
+                            </tr>
+                        </thead>
+
+                        <tbody></tbody>
+                    </table>
+
+                    <div class="grilla grilla-gap-0 grilla-2-col">
+
+                        <div class="grilla-input">
+                            <a href="index.html">
+                                <button type="button" class="enlace_btn">
+                                    <i class="fa fa-home" aria-hidden="true"></i>
+                                    Regresar al inicio
+                                </button>
+                            </a>
+
+                        </div>
+
+                        <div class="grilla-input">
+                            <button type="button" onclick="validar_formulario()"><i class="fa fa-arrow-right"
+                                    aria-hidden="true"></i>
+                                Continuar con el pedido
+                            </button>
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </div>
+
+</body>
+
+<!-- MODAL FOOTER -->
+<div class="modal" id="modal-footer">
+    <div class="modal-contenido">
+        <span class="icon-close" onclick="cerrarModal('modal-footer')">&times;</span>
+        <center>
+            <img id="imagen-modal" src="assets/media/images/img-personaje-question.png" alt="Imagen del personaje"
+                class="anim-movetodown-03s">
+        </center>
+        <h1 id="titulo-modal" class="text-color-red text-center anim-movetoup-03s">¡ERROR!</h1>
+        <p id="texto-modal" class="anim-movetoup-03s"></p>
+        <center>
+            <span id="btnclose-modal" onclick="cerrarModal('modal-footer')" class="cerrar anim-opacityg-05s">&times;
+                Cerrar</span>
+        </center>
+    </div>
+</div>
+
+<footer>
+
+    <div class="seccion_bloques_footer">
+
+        <div class="bloque_footer bloque_f1">
+            <h3 class="title_bloque_f">Contacto</h3>
+            <ul class="lista_info_contacto">
+                <li><i class="fa fa-phone fa-xs"></i> Telef. fijo: (01) 347 2354</li>
+                <li><i class="fa fa-mobile fa-xs"></i> Celular: +51 994 524 254</li>
+                <li><i class="fa fa-location-arrow fa-xs"></i> Dirección: Calle los erizos 2914</li>
+                <li><i class="fa fa-clock-o fa-xs"></i> Horarios: Lun – Vie | 8:30 – 18:30 hrs.</li>
+            </ul>
+        </div>
+
+        <div class="bloque_footer bloque_f2">
+            <h3 class="title_bloque_f">Suscribete a nuestro boletín</h3>
+            <form>
+                <div class="suscripcion_boletin">
+                    <input type="email" class="input_suscribe" id="txt-correo-sub" placeholder="Correo electrónico"
+                        onkeypress="return validar_correo(event);" value="admin-erizocorp@erizocorp.com">
+                    <button type="button" id="btn-suscribirse" class="boton_suscribe" onclick="validar_suscripcion()"><i
+                            class="fa fa-pencil-square-o fa-xs"></i> Registrarse</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="bloque_footer bloque_f1">
+            <h3 class="title_bloque_f">Redes sociales</h3>
+            <ul class="lista_info_social">
+                <li><a href="https://www.facebook.com/"><i class="fa fa-facebook-square fa-xs"></i> Facebook</a></li>
+                <li><a href="https://www.linkedin.com/"><i class="fa fa-linkedin-square fa-xs"></i> LinkedIn</a></li>
+                <li><a href="https://www.instagram.com/"><i class="fa fa-instagram fa-xs"></i> Instagram</a></li>
+                <li><a href="https://www.tiktok.com/"><i class="fa fa-share-square fa-xs"></i> TikTok</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="seccion_copyright_web">
+        <h4>Copyright @ 2026 - Erizo Enterprises - Desarrollado por Empire-Soft-Group</h4>
+    </div>
+
+</footer>
+
+<!-- FUNCIONES JS GLOBALES -->
+<script src="assets/js/funciones-globales.js"></script>
+
+<!-- FUNCIONES JS DE PAGINA FOMRULARIO DE PEDIDO -->
+<script src="assets/js/pages/funciones-frm-pedido.js"></script>
+
+</html>

@@ -1,0 +1,794 @@
+/****** CSS PARA RESPONSIVIDAD ******/
+
+/*===================================================================================*/
+/************************** VISTA PARA PANTALLAS CHICAS / MEDIANAS *******************/
+/*===================================================================================*/
+
+@media (min-width: 600px) and (max-width: 1000px) {
+  /********** ESTILOS GLOBALES **********/
+
+  .grilla {
+    column-gap: 2.5rem;
+  }
+
+  .grilla-3-col {
+    grid-template-columns: 1fr;
+  }
+
+  .grilla-5-col {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .grilla-input button {
+    margin-top: 0rem;
+  }
+
+  /* IMAGEN RESPONSIVA */
+
+  div.imagen-responsiva img {
+    width: 500px;
+  }
+
+  /** HEADER - BARRA SUPERIOR **/
+
+  .seccion_img_superior img {
+    max-width: 120px;
+  }
+
+  .seccion_txt_superior .titulo_superior {
+    font-size: 1.7rem;
+    margin-left: 6rem;
+  }
+
+  .seccion_txt_superior {
+    margin-left: -9rem;
+    margin-top: 1.15rem;
+  }
+
+  /**** HEADER - MENU DE NAVEGACION ****/
+
+  .barra_superior {
+    grid-template-columns: 0.5fr 0.6fr 1fr;
+  }
+
+  .navegacion_web {
+    display: none;
+  }
+
+  /**** HEADER - MENU RESPONSIVO PARA PANTALLAS CHICAS ****/
+
+  .navbar-rsp {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    animation: moveto_up 0.5s;
+  }
+
+  .menu-icon {
+    margin-right: 5rem;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .menu-hidden-rsp.show-menu {
+    display: block;
+  }
+
+  .menu-hidden-rsp.hide-menu {
+    animation: opacity_invr 0.5s ease forwards;
+    /*display: none;*/
+  }
+
+  .rsp-fonttype-1 {
+    font-size: 2.5rem;
+  }
+
+  .rsp-fonttype-3 {
+    font-size: 4.5rem;
+  }
+
+  .rsp-fonttype-4 {
+    font-size: 4.5rem;
+  }
+
+  /********** PAGINA PRINCIPAL **********/
+
+  /** SECCION DE FONDO **/
+
+  .contenedor_fondo img {
+    width: 350px;
+  }
+
+  .contenedor_fondo h1 {
+    font-size: 3rem;
+  }
+
+  /** SECCION DE BIENVENIDA **/
+
+  /* IMAGEN DE SECCION */
+  .bienvenida_image img {
+    max-width: 350px;
+    float: left;
+  }
+
+  /** SECCION DE PROPOSITO **/
+
+  /* IMAGEN DE SECCION */
+  .proposito_image img {
+    max-width: 350px;
+    float: right;
+  }
+
+  /********** PAGINA DE REGISTRO **********/
+
+  /*** CONTENEDOR REGISTRO ***/
+
+  .contenedor_register {
+    display: grid;
+    grid-template-columns: 0.2fr 1fr 0.2fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-template-areas:
+      ". . ."
+      ". box_register_rsp_smscreen ."
+      ". . .";
+    margin-right: 0rem;
+  }
+
+  .caja_register {
+    grid-area: box_register_rsp_smscreen;
+  }
+
+  .contenedor_register .imagen_caja img {
+    max-width: 120px;
+  }
+
+  .input_caja_register label {
+    font-size: 0.9rem;
+  }
+
+  .input_caja_register input, .input_caja_register select {
+    font-size: 0.9rem;
+    min-width: 250px;
+    margin-left: 2rem;
+  }
+
+  .contenedor_register .caja_register {
+    margin-top: -9rem;
+    margin-bottom: -37.59rem;
+  }
+
+  /********** PAGINA DE MENÚ DE COMIDAS **********/
+
+  .caja-producto {
+    padding-top: 0rem;
+    padding-left: 0rem;
+    padding-right: 0rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .producto-fondo h4 {
+    margin-top: 2rem;
+    font-size: 1.5rem;
+    margin-bottom: 0rem;
+  }
+
+  .s_productos .caja-enlace {
+    margin-top: 4rem;
+    text-align: center;
+  }
+
+  /********** PAGINA DE OFERTAS **********/
+
+  .caja-oferta {
+    padding-left: 0rem;
+    padding-right: 0rem;
+  }
+
+  .oferta-info-dscto {
+    grid-template-rows: 1.5rem 1.5rem;
+  }
+
+  .oferta-valdesc span {
+    margin-top: 2.5rem;
+    margin-right: 0.5rem;
+  }
+}
+
+/*===================================================================================*/
+/************************** VISTA PARA PANTALLAS LARGAS ******************************/
+/*===================================================================================*/
+
+@media screen and (min-width: 1001px) and (max-width: 1500px) {
+
+  /* IMAGEN RESPONSIVA */
+
+  div.imagen-responsiva img {
+    width: 600px;
+  }
+
+  /********** PAGINA OFERTAS **********/
+
+  .caja-oferta {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  /********** PAGINA MENU **********/
+
+  .grilla-5-col {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .grilla-gap-5 {
+    column-gap: 0rem;
+  }
+
+}
+
+/*===================================================================================*/
+/************************** VISTA PARA CELULARES Y TABLETS **************************/
+/*===================================================================================*/
+
+@media only screen and (max-device-width: 480px) {
+  /********** ESTILOS GLOBALES **********/
+
+  .input_form h4 {
+    font-size: 2.6rem;
+  }
+
+  .input_form {
+    margin-right: 0rem;
+    margin-left: 0rem;
+  }
+
+  /* ESTILOS PARA GRILLAS */
+
+  .grilla {
+    column-gap: 0rem;
+  }
+
+  .grilla-3-col {
+    grid-template-columns: 1fr;
+  }
+
+  .grilla-5-col {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* IMAGEN RESPONSIVA */
+
+  div.imagen-responsiva img {
+    width: 600px;
+  }
+
+  /* TITULO DE SECION O DE PARRAFO */
+
+  .titulo_seccion {
+    font-size: 3rem;
+  }
+
+  .tabla_moderna {
+    font-size: 1.6rem;
+  }
+
+  .grilla-input label {
+    font-size: 1.7rem;
+  }
+
+  .grilla-input input,
+  .grilla-input select,
+  .grilla-input button {
+    height: 80px;
+  }
+
+  .grilla-input input::placeholder {
+    font-size: 1.6rem;
+  }
+
+  .grilla-input select {
+    font-size: 1.6rem;
+  }
+
+  .grilla-input button {
+    font-size: 1.8rem;
+    margin-top: 0rem;
+  }
+
+  .boton-enlace {
+    font-size: 1.8rem;
+    padding: 2rem;
+  }
+
+  /** HEADER - BARRA SUPERIOR INFORMACION **/
+
+  .barra_superior {
+    grid-template-columns: 1fr;
+  }
+
+  .seccion_txt_superior {
+    margin-left: 0rem;
+  }
+
+  /** MENU RESPONSIVO OCULTO **/
+
+  .navbar-rsp {
+    justify-content: center;
+  }
+
+  .menu-icon {
+    margin-right: 0rem;
+    font-size: 5rem;
+  }
+
+  .menu-hidden-rsp.show-menu {
+    display: block;
+  }
+
+  .menu-hidden-rsp.hide-menu {
+    /*display: none;*/
+    animation: opacity_invr 0.5s ease forwards;
+  }
+
+  .menu-anim-rotation {
+    animation: rotacion 0.5s;
+  }
+
+  .menu-hidden-rsp li {
+    padding-top: 2.2rem;
+    padding-bottom: 2.2rem;
+  }
+
+  .menu-hidden-rsp li a {
+    font-size: 2.3rem;
+  }
+
+  .rsp-fonttype-2 {
+    font-size: 5rem;
+  }
+
+  .rsp-fonttype-3 {
+    font-size: 6rem;
+  }
+
+  .rsp-fonttype-4 {
+    font-size: 6rem;
+  }
+
+  /** HEADER - BARRA SUPERIOR **/
+
+  .seccion_img_superior img {
+    max-width: 300px;
+  }
+
+  .seccion_txt_superior {
+    display: none;
+  }
+
+  .navegacion_web {
+    display: none;
+  }
+
+  .navegacion_web {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .enlace_web {
+    font-size: 1.8rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  /** FOOTER - BLOQUES DE INFORMACION **/
+
+  .seccion_bloques_footer {
+    grid-template-columns: 1fr;
+  }
+
+  .bloque_footer .title_bloque_f {
+    font-size: 2.6rem;
+  }
+
+  .bloque_footer ul {
+    font-size: 2rem;
+    text-align: center;
+    padding-inline-start: 0px;
+  }
+
+  .bloque_footer .suscripcion_boletin {
+    grid-template-columns: 2fr 1fr;
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    padding-left: 2.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .bloque_footer .input_suscribe {
+    font-size: 2rem;
+  }
+
+  .bloque_footer .input_suscribe::placeholder {
+    font-size: 2rem;
+  }
+
+  .bloque_footer .boton_suscribe {
+    font-size: 2rem;
+  }
+
+  /********** PAGINA PRINCIPAL **********/
+
+  body.body-index {
+    overflow-x: hidden;
+  }
+
+  /** SECCION FONDO **/
+
+  .s_fondo {
+    min-height: 800px;
+  }
+
+  .contenedor_fondo img {
+    width: 500px;
+  }
+
+  .contenedor_fondo h1 {
+    font-size: 5rem;
+  }
+
+  /** SECCION DE BIENVENIDA **/
+
+  .bienvenida_image {
+    flex: 0 0 0px;
+  }
+
+  .bienvenida_image img {
+    max-width: 400px;
+    float: left;
+    margin-left: -6rem;
+  }
+
+  .s_bienvenida .titulo_seccion {
+    font-size: 3rem;
+    font-weight: 600;
+  }
+
+  .s_bienvenida .descripcion_seccion {
+    font-size: 1.8rem;
+  }
+
+  /** SECCION DE PROPOSITO **/
+
+  .proposito_image {
+    flex: 0 0 0px;
+  }
+
+  .proposito_message {
+    padding-left: 0rem;
+  }
+
+  .proposito_image img {
+    max-width: 400px;
+    float: right;
+    margin-right: -6rem;
+  }
+
+  .s_proposito .titulo_seccion {
+    font-size: 3rem;
+    font-weight: 600;
+  }
+
+  .s_proposito .descripcion_seccion {
+    font-size: 1.8rem;
+  }
+
+  /*** CONTENEDOR FOOTER ***/
+
+  .seccion_copyright_web {
+    min-height: 6.5vh;
+  }
+
+  .seccion_copyright_web h4 {
+    margin-top: 3.5rem;
+    font-size: 1.8rem;
+  }
+
+  /********** PAGINA LOGIN **********/
+
+  /*** CONTENEDOR LOGIN ***/
+
+  .contenedor_login .enlaces_caja a {
+    font-size: 2rem;
+  }
+
+  .contenedor_login {
+    display: grid;
+    grid-template-columns: 0.5fr 3fr 0.5fr;
+    grid-template-rows: 2fr 1fr 2fr;
+    gap: 0px 0px;
+    grid-template-areas:
+      ". . ."
+      ". box_login_rsp ."
+      ". . .";
+    margin-right: 0rem;
+  }
+
+  .contenedor_login .caja_login {
+    grid-area: box_login_rsp;
+    margin-top: -33rem;
+  }
+
+  .contenedor_login .imagen_caja img {
+    max-width: 220px;
+  }
+
+  .contenedor_login .titulo_caja {
+    text-align: center;
+    font-size: 3.1rem;
+  }
+
+  .contenedor_login .form-caja {
+    padding-bottom: 3rem;
+    padding-top: 4rem;
+  }
+
+  .contenedor_login .input_caja_login input {
+    font-size: 2rem;
+    min-height: 80px;
+    min-width: 550px;
+    border: none;
+  }
+
+  .contenedor_login .input_caja_login input::placeholder {
+    font-size: 2rem;
+  }
+
+  .contenedor_login .boton_caja {
+    font-size: 2rem;
+    min-width: 550px;
+    min-height: 80px;
+  }
+
+  .contenedor_login .enlaces_caja {
+    font-size: 2rem;
+    margin-top: 3rem;
+  }
+
+  .contenedor_login .enlaces_caja a {
+    margin-bottom: 1rem;
+  }
+
+  /********** PAGINA REGISTRO **********/
+
+  /*** CONTENEDOR REGISTRO ***/
+
+  .contenedor_register {
+    display: grid;
+    grid-template-columns: 0.2fr 3fr 0.2fr;
+    grid-template-rows: 4fr 1fr 4fr;
+    gap: 0px 0px;
+    grid-template-areas:
+      ". . ."
+      ". box_register_rsp ."
+      ". . .";
+    margin-right: 0rem;
+  }
+
+  .contenedor_register .caja_register {
+    grid-area: box_register_rsp;
+    margin-top: -59.445rem;
+    margin-bottom: -61.3rem;
+  }
+
+  .contenedor_register .imagen_caja img {
+    max-width: 220px;
+  }
+
+  .contenedor_register .titulo_caja {
+    font-size: 2.6rem;
+  }
+
+  .contenedor_register .form-caja {
+    padding-bottom: 1.2rem;
+    padding-top: 1.2rem;
+  }
+
+  .contenedor_register .input_caja_register {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .contenedor_register .input_caja_register label {
+    font-size: 2rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  .contenedor_register .input_caja_register input, .contenedor_register .input_caja_register select {
+    font-size: 2rem;
+    min-height: 80px;
+    min-width: 300px;
+  }
+
+  .contenedor_register .input_caja_register select option {
+    font-size: 0.8rem;
+  }
+
+  .contenedor_register .input_caja_register input::placeholder {
+    font-size: 2rem;
+  }
+
+  .contenedor_register .boton_caja {
+    font-size: 2rem;
+    min-width: 760px;
+    min-height: 100px;
+    margin-top: 2rem;
+  }
+
+  .contenedor_register .enlaces_caja {
+    margin-top: 1.5rem;
+  }
+
+  .contenedor_register .enlaces_caja a {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+  }
+
+  /********** PAGINA PEDIDOS REALIZADOS **********/
+
+  .s_pedidos .caja-enlace {
+    margin-top: 6rem;
+    text-align: center;
+  }
+
+  /********** PAGINA MENÚ DE PLATOS DISPONIBLES **********/
+
+  .producto-fondo {
+    width: 400px;
+    height: 400px;
+  }
+
+  .producto-imagen {
+    max-width: 400px;
+    max-height: 400px;
+  }
+
+  .producto-fondo h4 {
+    margin-top: 2.5rem;
+    font-size: 2.4rem;
+  }
+
+  .producto-fondo p {
+    font-size: 1.7rem;
+    margin-left: 1.2rem;
+    margin-right: 1.2rem;
+  }
+
+  .producto-fondo .producto-precio span:first-child h5 {
+    font-size: 1.7rem;
+    width: 80px;
+  }
+
+  .producto-fondo .producto-precio span:last-child h5 {
+    font-size: 2.2rem;
+    width: 110px;
+  }
+
+  .producto-fondo .producto-precio {
+    margin-bottom: 0.8rem;
+  }
+
+  .boton-addpedido {
+    font-size: 1.6rem;
+  }
+
+  .s_productos .caja-enlace {
+    margin-top: 6rem;
+    text-align: center;
+  }
+
+  /********** PAGINA OFERTAS **********/
+
+  .oferta-imagen {
+    height: 300px;
+  }
+
+  .oferta-imagen img {
+    height: 300px;
+  }
+
+  .oferta-detalle {
+    height: 300px;
+  }
+
+  .oferta-info-dscto {
+    grid-template-rows: 2rem 2rem;
+  }
+
+  .oferta-detalle h4 {
+    font-size: 2rem;
+  }
+
+  .oferta-detalle p {
+    font-size: 1.8rem;
+    margin-top: 2rem;
+  }
+
+  .oferta-detalle h4,
+  .oferta-detalle p {
+    text-shadow: none;
+  }
+
+  .oferta-valdesc span {
+    margin-right: 0.5rem;
+    padding-top: 1.4rem;
+    padding-bottom: 1.4rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    font-size: 1.5rem;
+    animation: none;
+  }
+
+  .oferta-precio {
+    grid-template-columns: 0.05fr 1fr;
+    grid-template-rows: 2rem 2rem;
+  }
+
+  .oferta-precio span:first-child h5 {
+    font-size: 1.5rem;
+    padding-left: 0.55rem;
+    padding-right: 0.55rem;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+    width: 70px;
+    margin-right: 0.5rem;
+  }
+
+  .oferta-precio span:last-child h5 {
+    font-size: 1.8rem;
+    padding-left: 0.65rem;
+    padding-right: 0.65rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+
+    width: 80px;
+  }
+
+  .oferta-info-stock {
+    grid-template-columns: 1.5fr 1.5fr;
+  }
+
+  .oferta-info-stock .oferta-cantidad h5 {
+    font-size: 1.65rem;
+  }
+
+  .text-danger {
+    text-shadow: none;
+    animation: none;
+  }
+
+  /** ESTILOS RESPONSIVOS PARA MODAL **/
+
+  .modal-contenido {
+    padding: 2.5rem;
+  }
+
+  span.cerrar {
+    padding: 0.5rem 0.75rem 0.5rem 0.75rem;
+    font-size: 2.25rem;
+  }
+
+  .modal h1 {
+    font-size: 3rem;
+  }
+
+  .modal p {
+    margin-top: 1rem;
+    margin-bottom: 2.5rem;
+    font-size: 2.5rem;
+  }
+
+  .modal img {
+    max-width: 400px;
+  }
+
+}

@@ -1,0 +1,19 @@
+{
+  "table": "PEDIDO_REALIZADO",
+  "datos_cliente": {
+    "fullname_c": "Guillermo Salas Linares",
+    "address_c": "Pasaje las beronas 887",
+    "phone_c": "995645264"
+  },
+  "datos_pedido": [
+    {
+      "id_p": 1,
+      "nombre_p": "Arroz chaufa",
+      "detall_p": "Rico arroz con sillao salteado con cebolla china, pollo, huevo y hot-dog.",
+      "precof_p": 10,
+      "stocks_p": 10,
+      "nomimg_p": "chaufa",
+      "cantped_xplato": 2
+    }
+  ]
+}

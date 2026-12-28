@@ -1,0 +1,107 @@
+/****** CSS - PAGINA DE FORMULARIO DE PEDIDOS ******/
+
+.s_frmpedidos {
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.tabla_moderna.tabla_frmpedido thead tr {
+  border-bottom: 2px solid rgba(0, 16, 62, 0.8);
+  background-color: rgba(110, 171, 255, 0.6);
+  color: #000000;
+}
+
+.tabla_moderna.tabla_frmpedido tbody tr td:first-child,
+.tabla_moderna.tabla_frmpedido tbody tr td:first-child+td {
+  text-align: left;
+}
+
+.s_frmpedidos .caja-enlace {
+  margin-top: 4rem;
+  text-align: center;
+}
+
+
+.grilla-input input, .grilla-input select {
+  border: 2px solid rgba(51, 51, 51, 0.6);
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1rem;
+  transition: all 0.5s;
+}
+
+.grilla-input input:hover {
+  border: 2px solid rgba(0, 139, 209, 0.6);
+  box-shadow: #8beeff 2px 3px 2px;
+}
+
+.s_loadpedidos {
+  display: none;
+}
+
+/* CAJA DE PRODUCTOS */
+
+.caja-oferta {
+  display: grid;
+  grid-template-columns: 0.5fr 3fr;
+  align-items: center;
+  padding-left: 15rem;
+  padding-right: 15rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  animation: moveto_right 1s;
+}
+
+.oferta-imagen {
+  border: 1px solid rgb(0 8 105 / 60%);
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  text-align: center;
+  height: 200px;
+  /*box-shadow: #ccc 2px 3px 2px;*/
+}
+
+.oferta-imagen img {
+  height: 200px;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.oferta-detalle {
+  background: #52a9fb;
+  background: radial-gradient(circle, rgb(2 0 131) 0%, rgb(19 61 169) 50%, rgb(0 37 143) 100%);
+
+  border-top: 1.5px solid rgba(0, 45, 128, 0.4);
+  border-bottom: 1.5px solid rgba(0, 45, 128, 0.4);
+  border-right: 1.5px solid rgba(0, 45, 128, 0.4);
+  border-left: none;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  padding-left: 2rem;
+  color: rgb(255, 255, 255);
+
+  height: 200px;
+  /*box-shadow: #ccc 2px 3px 2px;*/
+}
+
+.oferta-detalle h4 {
+  font-size: 1.5rem;
+}
+
+.oferta-detalle p {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-right: 1.5rem;
+}
+
+.oferta-info-dscto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 2rem 2rem;
+  align-items: center;
+}
+
+.oferta-nomprod h4 {
+  margin-top: 3rem;
+  margin-bottom: 0rem;
+  float: inline-start;
+}

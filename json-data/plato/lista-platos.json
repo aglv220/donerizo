@@ -1,0 +1,96 @@
+{
+	"table": "LISTADO_PLATOS",
+	"rows":
+	[
+		{
+			"id_p": 1,
+			"nombre_p": "Arroz chaufa",
+			"detall_p": "Rico arroz con sillao salteado con cebolla china, pollo, huevo y hot-dog.",
+			"precog_p": 18,
+			"precof_p": 10,
+			"stocks_p": 10,
+			"nomimg_p": "chaufa"
+		},
+		{
+			"id_p": 2,
+			"nombre_p": "Arroz con pollo",
+			"detall_p": "Delicioso arroz cocido junto a pollo, culantro y verduras.",
+			"precog_p": 15,
+			"precof_p": 8,
+			"stocks_p": 15,
+			"nomimg_p": "arrozp"
+		},
+		{
+			"id_p": 3,
+			"nombre_p": "Lomo saltado",
+			"detall_p": "Rico plato que combina jugosos trozos de carne salteados con cebolla, tomate y papas fritas.",
+			"precog_p": 20,
+			"precof_p": 12,
+			"stocks_p": 12,
+			"nomimg_p": "lomosl"
+		},
+		{
+			"id_p": 4,
+			"nombre_p": "Bisteck a lo pobre",
+			"detall_p": "Rico plato peruano que combina bistec de res con papas fritas, arroz, huevo frito y plátano.",
+			"precog_p": 20,
+			"precof_p": 10,
+			"stocks_p": 10,
+			"nomimg_p": "bistec"
+		},
+		{
+			"id_p": 5,
+			"nombre_p": "Pollo broaster",
+			"detall_p": "Crujiente pollo frito marinado y empanizado para lograr una textura dorada y jugosa.",
+			"precog_p": 19,
+			"precof_p": 10,
+			"stocks_p": 15,
+			"nomimg_p": "pollob"
+		},
+		{
+			"id_p": 6,
+			"nombre_p": "Causa de Pollo",
+			"detall_p": "Tradicional plato peruano elaborado con capas de papa amarilla sazonada con limón y ají,",
+			"precog_p": 17,
+			"precof_p": 9,
+			"stocks_p": 8,
+			"nomimg_p": "causap"
+		},
+		{
+			"id_p": 7,
+			"nombre_p": "Ají de gallina",
+			"detall_p": "Rico plato de pollo deshilachado en una cremosa salsa de ají amarillo, pan y leche.",
+			"precog_p": 20,
+			"precof_p": 12,
+			"stocks_p": 10,
+			"nomimg_p": "ajigal"
+		},
+		{
+			"id_p": 8,
+			"nombre_p": "Estofado de pollo",
+			"detall_p": "Rico guiso peruano de pollo cocido con papas, verduras y salsa de tomate y especias.",
+			"precog_p": 18,
+			"precof_p": 10,
+			"stocks_p": 11,
+			"nomimg_p": "estofa"
+		},
+		{
+			"id_p": 9,
+			"nombre_p": "Picante de carne",
+			"detall_p": "Sabroso guiso peruano con trozos de carne con salsa especiada con ajíes.",
+			"precog_p": 21,
+			"precof_p": 11,
+			"stocks_p": 15,
+			"nomimg_p": "picant"
+		},
+		{
+			"id_p": 10,
+			"nombre_p": "Pollo al Horno",
+			"detall_p": "Jugoso plato de pollo sazonado con especia y horneado dorado.",
+			"precog_p": 19,
+			"precof_p": 11,
+			"stocks_p": 16,
+			"nomimg_p": "polloh"
+		}
+	]
+}

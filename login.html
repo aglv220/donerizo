@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar sesión</title>
+
+    <!-- HOJA DE ESTILOS - ANIMACIONES DE LA WEB -->
+    <link rel="stylesheet" href="assets/css/animaciones-web.css">
+
+    <!-- HOJA DE ESTILOS - CSS GLOBAL PARA TODAS LAS PAGINAS -->
+    <link rel="stylesheet" href="assets/css/estilos-globales.css">
+
+    <!-- HOJA DE ESTILOS - CSS DE LA PÁGINA DE LOGIN -->
+    <link rel="stylesheet" href="assets/css/estilos-login.css">
+
+    <!-- HOJA DE ESTILOS - CSS PARA RESPONSIVIDAD DE LA WEB -->
+    <link rel="stylesheet" href="assets/css/responsive-web.css">
+
+    <!-- HOJA DE ESTILOS - PAQUETE ADICIONAL DE ICONOS -->
+    <link rel="stylesheet" href="assets/css/icons.min.css">
+
+    <!-- FAVICON DE LA WEB -->
+    <link rel="shortcut icon" href="assets/media/favicons/favicon-oficial.png" type="image/x-icon">
+
+    <!-- FONT AWESOME - PAQUETE DE ICONOS SVG -->
+    <script src="https://kit.fontawesome.com/aa763a1e2c.js" crossorigin="anonymous"></script>
+
+    <!-- SCRIPT DE VALIDACION DE CARACTERES -->
+    <script src="assets/js/funciones-validacion.js"></script>
+</head>
+
+<body>
+
+    <div class="contenedor_login">
+
+        <div class="caja_login">
+
+            <form id="frm-login" class="form-caja" method="post">
+
+                <div class="imagen_caja">
+                    <img src="assets/media/logos/logo-erizo-version-3.png" alt="">
+                </div>
+
+                <h2 class="titulo_caja">Ingresa a tu cuenta</h2>
+
+                <input type="hidden" name="ACTION_CONTROLLER" value="iniciar_sesion">
+
+                <div class="input_caja_login">
+                    <input id="txt-usuario" name="input-nomusu" type="text"
+                        placeholder="Usuario de acceso (nro. de documento)" onkeypress="return solo_numeros_int(event);"
+                        maxlength="9" value="admin-erizocorp@erizocorp.com">
+                </div>
+
+                <div class="input_caja_login">
+                    <input id="txt-password" name="input-password" type="password" placeholder="Contraseña de acceso"
+                        onkeypress="return validar_password(event);" minlength="8" maxlength="20" value="qwerty2026">
+                </div>
+
+                <div class="input_caja_login">
+
+                    <button id="btn-login" type="button" onclick="validar_inputs()" class="boton_caja">
+                        <i class="fa fa-sign-in"></i> Iniciar sesión
+                    </button>
+
+                </div>
+
+                <div class="enlaces_caja">
+                    <a href="registrar.html">¿No estás registrado? Crea una cuenta aquí</a>
+
+                    <a href="index.html"><i class="fa fa-home"></i> Regresar al Inicio</a>
+                </div>
+
+                <div class="modal" id="modal-footer">
+                    <div class="modal-contenido">
+                        <span class="icon-close" onclick="cerrarModal('modal-footer')">&times;</span>
+                        <center>
+                            <img id="imagen-modal" src="assets/media/images/img-personaje-question.png"
+                                alt="Imagen del personaje" class="anim-movetodown-03s">
+                        </center>
+                        <h1 id="titulo-modal" class="text-color-red text-center anim-movetoup-03s">¡ERROR!</h1>
+                        <p id="texto-modal" class="anim-movetoup-03s"></p>
+                        <center>
+                            <span id="btnclose-modal" onclick="cerrarModal('modal-footer')"
+                                class="cerrar anim-opacityg-05s">&times; Cerrar</span>
+                        </center>
+                    </div>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+
+<!-- FUNCIONES JS GLOBALES -->
+<script src="assets/js/funciones-globales.js"></script>
+
+<!-- FUNCIONES JS DE PAGINA LOGIN -->
+<script src="assets/js/pages/funciones-login.js"></script>
+
+</html>

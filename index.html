@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Página principal</title>
+
+    <!-- HOJA DE ESTILOS - ANIMACIONES DE LA WEB -->
+    <link rel="stylesheet" href="assets/css/animaciones-web.css">
+
+    <!-- HOJA DE ESTILOS - CSS GLOBAL PARA TODAS LAS PAGINAS -->
+    <link rel="stylesheet" href="assets/css/estilos-globales.css">
+
+    <!-- HOJA DE ESTILOS - CSS DE LA PÁGINA PRINCIPAL -->
+    <link rel="stylesheet" href="assets/css/estilos-index.css">
+
+    <!-- HOJA DE ESTILOS - CSS PARA RESPONSIVIDAD DE LA WEB -->
+    <link rel="stylesheet" href="assets/css/responsive-web.css">
+
+    <!-- HOJA DE ESTILOS - PAQUETE ADICIONAL DE ICONOS -->
+    <link rel="stylesheet" href="assets/css/icons.min.css">
+
+    <!-- FAVICON DE LA WEB -->
+    <link rel="shortcut icon" href="assets/media/favicons/favicon-oficial.png" type="image/x-icon">
+
+    <!-- FONT AWESOME - PAQUETE DE ICONOS SVG -->
+    <script src="https://kit.fontawesome.com/aa763a1e2c.js" crossorigin="anonymous"></script>
+
+    <!-- SCRIPT DE VALIDACION DE CARACTERES -->
+    <script src="assets/js/funciones-validacion.js"></script>
+
+</head>
+
+<header class="header_web">
+
+    <div class="barra_superior">
+
+        <div class="seccion_img_superior">
+
+            <a href="index.html">
+                <img src="assets/media/logos/logo-erizo-version-1.png" alt="Logo de la empresa">
+            </a>
+
+        </div>
+
+        <div class="seccion_txt_superior">
+
+            <h1 class="titulo_superior"><i class="mdi mdi-silverware-variant"></i> Don Erizo</h1>
+
+        </div>
+
+        <nav class="navbar-rsp">
+            <div class="menu-icon rsp-fonttype-1" onclick="toggle_menuresp()">
+                ☰
+            </div>
+        </nav>
+
+    </div>
+
+    <!-- LISTA DE NAVEGACION RESPONSIVA OCULTA -->
+    <ul class="menu-hidden-rsp">
+        <li>
+            <a href="menu.html"><i class="fa fa-newspaper-o"></i> Menú</a>
+        </li>
+        <li>
+            <a href="form_pedido.html"><i class="fa fa-cart-plus"></i> Nuevo pedido</a>
+        </li>
+        <li>
+            <a href="ofertas.html"><i class="fa fa-tags"></i> Ofertas</a>
+        </li>
+        <li>
+            <a href="pedidos.html"><i class="fa fa-cubes"></i> Mis pedidos</a>
+        </li>
+        <li>
+            <a href="login.html"><i class="fa fa-user"></i> Login</a>
+        </li>
+    </ul>
+
+    <!-- NAVEGACION PRINCIPAL DE LA WEB -->
+    <div class="navegacion_web">
+        <a class="enlace_web" href="menu.html"><i class="fa fa-newspaper-o"></i> Menú</a>
+        <a class="enlace_web" href="form_pedido.html"><i class="fa fa-cart-plus"></i> Nuevo pedido</a>
+        <a class="enlace_web" href="ofertas.html"><i class="fa fa-tags"></i> Ofertas</a>
+        <a class="enlace_web" href="pedidos.html"><i class="fa fa-cubes"></i> Mis pedidos</a>
+        <a class="enlace_web" href="login.html"><i class="fa fa-user"></i> Login</a>
+    </div>
+
+</header>
+
+<body class="body-index">
+
+    <div class="contenedor-body wallpaper">
+
+        <section class="s_fondo">
+
+            <div class="contenedor_fondo">
+                <img src="assets/media/logos/logo-erizo-version-2.png" class="anim-movetodown-05s"
+                    alt="Logo del negocio">
+
+                <h1 class="anim-movetoup-05s">Lo más delicicioso al alcance de tu bolsillo</h1>
+            </div>
+
+        </section>
+
+        <section class="s_bienvenida">
+
+            <div class="contenedor_bienvenida">
+
+                <div class="bienvenida_image">
+                    <img src="assets/media/images/img-personaje-greeting.png" class="fade-in-up"
+                        alt="Personaje del negocio">
+                </div>
+
+                <div class="bienvenida_message">
+                    <p class="titulo_seccion fade-in-up">
+                        Te damos la bienvenida
+                    </p>
+
+                    <p class="descripcion_seccion fade-in-up">
+                        Aquí encontrarás publicadas las mejores ofertas del momento en alimentos preparados por
+                        restaurantes importantes del Perú.
+                    </p>
+
+                    <p class="descripcion_seccion fade-in-up">
+                        No te pierdas esta oportunidad y se testigo de las múltiples
+                        opciones que tenemos para ti en platos y restaurantes conocidos y por conocer.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="s_proposito">
+
+            <div class="contenedor_proposito">
+
+                <div class="proposito_message">
+
+                    <p class="titulo_seccion fade-in-up">
+                        Nuestro propósito
+                    </p>
+
+                    <p class="descripcion_seccion fade-in-up">
+                        Reducir el gran desperdicio diario de alimentos por parte de los restaurantes, ya sea por
+                        encontrarse próximos a vencer o por no lograrse vender.
+                    </p>
+                    <p class="descripcion_seccion fade-in-up">
+                        De tal manera es que conseguimos rescatar dichos alimentos con el fin de revenderlos al menor
+                        precio posible.
+                    </p>
+
+                </div>
+
+                <div class="proposito_image">
+                    <img src="assets/media/images/img-personaje-sitting.png" class="fade-in-up"
+                        alt="Personaje del negocio">
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+
+<!-- MODAL FOOTER -->
+<div class="modal" id="modal-footer">
+    <div class="modal-contenido">
+        <span class="icon-close" onclick="cerrarModal('modal-footer')">&times;</span>
+        <center>
+            <img id="imagen-modal" src="assets/media/images/img-personaje-question.png" alt="Imagen del personaje"
+                class="anim-movetodown-03s">
+        </center>
+        <h1 id="titulo-modal" class="text-color-red text-center anim-movetoup-03s">¡ERROR!</h1>
+        <p id="texto-modal" class="anim-movetoup-03s"></p>
+        <center>
+            <span id="btnclose-modal" onclick="cerrarModal('modal-footer')" class="cerrar anim-opacityg-05s">&times;
+                Cerrar</span>
+        </center>
+    </div>
+</div>
+
+<footer>
+
+    <div class="seccion_bloques_footer">
+
+        <div class="bloque_footer bloque_f1">
+            <h3 class="title_bloque_f">Contacto</h3>
+            <ul class="lista_info_contacto">
+                <li><i class="fa fa-phone fa-xs"></i> Telef. fijo: (01) 347 2354</li>
+                <li><i class="fa fa-mobile fa-xs"></i> Celular: +51 994 524 254</li>
+                <li><i class="fa fa-location-arrow fa-xs"></i> Dirección: Calle los erizos 2914</li>
+                <li><i class="fa fa-clock-o fa-xs"></i> Horarios: Lun – Vie | 8:30 – 18:30 hrs.</li>
+            </ul>
+        </div>
+
+        <div class="bloque_footer bloque_f2">
+            <h3 class="title_bloque_f">Suscribete a nuestro boletín</h3>
+
+            <form id="frm-suscripcion" method="post" enctype="multipart/form-data">
+                <div class="suscripcion_boletin">
+
+                    <input type="hidden" name="ACTION_CONTROLLER" value="guardar_suscriptor">
+
+                    <input type="email" name="input-emailuser" class="input_suscribe" id="txt-correo-sub"
+                        placeholder="Correo electrónico" onkeypress="return validar_correo(event);" value="admin-erizocorp@erizocorp.com">
+
+                    <button type="button" onclick="validar_suscripcion()" id="btn-suscribirse" class="boton_suscribe">
+                        <i class="fa fa-pencil-square-o fa-xs"></i>
+                        Registrarse
+                    </button>
+                </div>
+            </form>
+
+        </div>
+
+        <div class="bloque_footer bloque_f1">
+            <h3 class="title_bloque_f">Redes sociales</h3>
+            <ul class="lista_info_social">
+                <li><a href="https://www.facebook.com/"><i class="fa fa-facebook-square fa-xs"></i> Facebook</a></li>
+                <li><a href="https://www.linkedin.com/"><i class="fa fa-linkedin-square fa-xs"></i> LinkedIn</a></li>
+                <li><a href="https://www.instagram.com/"><i class="fa fa-instagram fa-xs"></i> Instagram</a></li>
+                <li><a href="https://www.tiktok.com/"><i class="fa fa-share-square fa-xs"></i> TikTok</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="seccion_copyright_web">
+        <h4>Copyright @ 2026 - Erizo Enterprises - Desarrollado por Empire-Soft-Group</h4>
+    </div>
+
+</footer>
+
+<!-- FUNCIONES JS GLOBALES -->
+<script src="assets/js/funciones-globales.js"></script>
+
+<!-- FUNCIONES JS DE PAGINA PRINCIPAL -->
+<script src="assets/js/pages/funciones-index.js"></script>
+
+</html>

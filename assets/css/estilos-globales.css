@@ -1,0 +1,1016 @@
+/****** CSS GLOBAL - PARA TODAS LAS PAGINAS ******/
+
+/*** ESTILOS DE COMPONENTES HTML ***/
+
+html {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+body {
+  margin: auto;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/******************** ESTILOS DE COMPONENTES PRINCIPALES DE LA WEB ********************/
+
+/****** HEADER - COTENEDOR SUPERIOR #1 - LOGO DE EMPRESA Y TITULO ******/
+
+.barra_superior {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding-bottom: 1rem;
+  padding-top: 1rem;
+
+  /*background: #027ced;
+  background: radial-gradient(circle,
+      rgba(2, 124, 237, 1) 0%,
+      rgba(0, 107, 207, 1) 50%,
+      rgba(0, 87, 168, 1) 100%);*/
+
+  background: radial-gradient(circle,
+      #0147b7 0%,
+      #023b96 50%,
+      #012c71 100%);
+
+  background-size: 400% 400%;
+  animation: fondo_gradiente 10s ease-in-out infinite;
+}
+
+/* MENU RESPONSIVO PARA PANTALLAS CHICAS */
+
+.navbar-rsp {
+  display: none;
+}
+
+.menu-icon {
+  font-size: 2.5rem;
+  color: #fff;
+  cursor: pointer;
+}
+
+.menu-anim-rotation {
+  animation: rotacion 0.5s;
+}
+
+.menu-hidden-rsp {
+  background: #0042a4;
+  background: linear-gradient(271deg, rgb(0, 19, 71) 0%, rgb(0, 90, 146) 50%, rgb(0, 44, 82) 100%);
+
+  margin-block-start: 0em;
+  margin-block-end: 0em;
+  padding-inline-start: 0px;
+
+  position: absolute;
+  z-index: 9997;
+  width: 100%;
+
+  display: none;
+}
+
+.menu-hidden-rsp.show-menu {
+  display: none;
+}
+
+.menu-hidden-rsp li::marker {
+  content: none;
+}
+
+.menu-hidden-rsp li {
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.menu-hidden-rsp li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.menu-hidden-rsp li:has(a) {
+  background: rgba(255, 255, 255, 0.1);
+  transition: background-color 0.5s ease;
+}
+
+.menu-hidden-rsp li:has(a:hover) {
+  background: #027ced;
+  background: radial-gradient(circle, rgb(2 81 179) 0%, rgb(0 50 121) 50%, rgb(0 18 83) 100%);
+}
+
+.menu-hidden-rsp li a:hover {
+  text-shadow: -1px 1px 4px #f4f4f4;
+}
+
+.menu-hidden-rsp.show-menu {
+  /* ANIMACION DE MENU RESPONSIVO - ANIMACION HACIA ABAJO */
+  animation: moveto_down 0.5s;
+}
+
+.menu-hidden-rsp.hide-menu {
+  /* ANIMACION DE MENU RESPONSIVO - ANIMACION OPACIDAD INVERTIDA */
+  animation: opacity_invr 0.5s ease forwards;
+}
+
+.rsp-fonttype-1 {
+  /* TAMAÑO DE FUENTE PERSONALIZADO NRO. 1 */
+  font-size: 2.5rem;
+}
+
+.rsp-fonttype-2 {
+  /* TAMAÑO DE FUENTE PERSONALIZADO NRO. 2 */
+  font-size: 2rem;
+}
+
+.rsp-fonttype-3 {
+  /* TAMAÑO DE FUENTE PERSONALIZADO NRO. 3 */
+  font-size: 4.5rem;
+}
+
+.rsp-fonttype-4 {
+  /* TAMAÑO DE FUENTE PERSONALIZADO NRO. 4 */
+  font-size: 6rem;
+}
+
+/* LOGO DE LA WEB */
+
+.seccion_img_superior {
+  text-align: center;
+}
+
+.seccion_img_superior img {
+  position: relative;
+  z-index: 1;
+  max-width: 150px;
+  animation: moveto_right 1s;
+}
+
+/* TITULO DE LA WEB */
+
+.seccion_txt_superior {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.titulo_superior {
+  color: #fff;
+  animation: moveto_left 1s;
+  font-family: "Segoe Script", "Lucida Handwriting", cursive;
+}
+
+/****** HEADER - COTENEDOR SUPERIOR #2 - NAVEGACION WEB ******/
+
+.navegacion_web {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  background-color: #022553;
+}
+
+.enlace_web {
+  text-align: center;
+
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+
+  color: #fff;
+  text-decoration: none;
+
+  border-bottom: 2px solid #012656;
+  transition: 1s;
+}
+
+.enlace_web:hover {
+  text-shadow: -1px 1px 4px #cdcdcd;
+  background-color: #024667;
+  border-bottom: 2px solid #00f3ff;
+  transition: 1s;
+}
+
+/****** FOOTER - CONTENEDORES Y BLOQUES DEL PIE DE PAGINA ******/
+
+footer {
+  width: 100%;
+}
+
+.seccion_bloques_footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.bloque_footer {
+  color: #fff;
+  padding-bottom: 2rem;
+  padding-top: 1rem;
+}
+
+.bloque_footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.bloque_f1 {
+  background: #003376;
+}
+
+.bloque_f2 {
+  background: #034191;
+}
+
+.title_bloque_f {
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+/* APLICAR ANIMACIONES A BLOQUES DE FOOTER */
+
+.bloque_footer:first-child h3,
+.bloque_footer:first-child ul {
+  animation: opacity_g 1s;
+}
+
+.bloque_f2 h3,
+.bloque_f2 form {
+  animation: opacity_g 1s;
+}
+
+.bloque_footer:last-child h3,
+.bloque_footer:last-child ul {
+  animation: opacity_g 1s;
+}
+
+/* BLOQUE CONTACTO */
+
+.lista_info_contacto li::marker {
+  content: none;
+}
+
+/* BLOQUE SUSCRIPCION */
+
+.suscripcion_boletin {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding-top: 1.5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.input_suscribe {
+  border-top-left-radius: 25px;
+  border-bottom-left-radius: 25px;
+  text-align: center;
+  font-weight: 300;
+  font-size: 0.9rem;
+}
+
+.input_suscribe::placeholder {
+  text-align: center;
+  font-weight: 300;
+  font-size: 0.9rem;
+}
+
+.boton_suscribe {
+  border: none;
+  background-color: #006ed5;
+  border-top-right-radius: 25px;
+  border-bottom-right-radius: 25px;
+  font-weight: 300;
+  font-size: 0.9rem;
+  color: #fff;
+  text-decoration: none;
+  padding: 1rem;
+  transition: all 0.5s;
+  max-width: 300px;
+  text-align: center;
+}
+
+.boton_suscribe:hover {
+  text-shadow: -1px 1px 4px #ffffff;
+  background-color: #002a61;
+}
+
+/* BLOQUE REDES SOCIALES */
+
+.lista_info_social li::marker {
+  content: none;
+}
+
+/****** FOOTER - CONTENEDOR COPYRIGHT INFERIOR DE LA WEB ******/
+
+.seccion_copyright_web {
+  padding: 1rem;
+  text-align: center;
+  background-color: #002555;
+  color: #fff;
+}
+
+.seccion_copyright_web h4 {
+  animation: opacity_g 1s;
+}
+
+/******************** CLASES CSS GLOBALES ********************/
+
+/***** CONTENEDOR BODY ******/
+
+.contenedor-body.wallpaper {
+  background: linear-gradient(rgba(249, 224, 189, 0.8)), url(../../assets/media/wallpapers/fondo-body.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.contenedor-body section {
+  padding-top: 2rem;
+  padding-left: 4rem;
+  padding-right: 4rem;
+  padding-bottom: 4rem;
+  color: #fff;
+}
+
+/* MARGENES PERSONALIZADOS */
+
+.margin-l-1 {
+  margin-left: 1rem;
+}
+
+.margin-r-1 {
+  margin-right: 1rem;
+}
+
+.margin-t-0 {
+  margin-top: 0rem;
+}
+
+.margin-t-1 {
+  margin-top: 1rem;
+}
+
+.margin-t-2 {
+  margin-top: 2rem;
+}
+
+.margin-t-3 {
+  margin-top: 3rem;
+}
+
+.margin-t-4 {
+  margin-top: 4rem;
+}
+
+.margin-t-5 {
+  margin-top: 5rem;
+}
+
+.margin-b-0 {
+  margin-bottom: 0rem;
+}
+
+.margin-b-1 {
+  margin-bottom: 1rem;
+}
+
+.margin-b-2 {
+  margin-bottom: 2rem;
+}
+
+.margin-b-3 {
+  margin-bottom: 3rem;
+}
+
+.margin-b-4 {
+  margin-bottom: 4rem;
+}
+
+.margin-b-5 {
+  margin-bottom: 5rem;
+}
+
+/* ESTILOS DE GRILLAS PERSONALIZADAS */
+
+.grilla {
+  display: grid;
+  align-items: center;
+}
+
+/* ESPACIADO ENTRE COLUMNAS O FILAS DE GRILLAS */
+
+.grilla-gap-0 {
+  column-gap: 0;
+}
+
+.grilla-gap-1 {
+  column-gap: 1rem;
+}
+
+.grilla-gap-3 {
+  column-gap: 3rem;
+}
+
+.grilla-gap-5 {
+  column-gap: 5rem;
+}
+
+.grilla-gap-10 {
+  column-gap: 10rem;
+}
+
+/* CANTIDAD DE COLUMNAS DENTRO DE UNA GRILLA */
+
+.grilla-2-col {
+  grid-template-columns: 1fr 1fr;
+}
+
+.grilla-3-col {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.grilla-4-col {
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.grilla-5-col {
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
+/* TAMAÑO DE FILAS DE LA GRILLA */
+
+.g2-col-row-xs {
+  grid-template-rows: 0.5rem 0.5rem;
+}
+
+.g2-col-row-sm {
+  grid-template-rows: 1rem 1rem;
+}
+
+/* DIVS DE INPUTS DENTRO DE GRILLAS */
+
+.grilla-input {
+  padding: 0.6rem;
+}
+
+.grilla-input label {
+  color: #3e3e3e;
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  animation: moveto_right 1s;
+}
+
+.grilla-input input,
+.grilla-input select,
+.grilla-input button {
+  width: 100%;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 300;
+  font-size: 0.9rem;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  animation: moveto_right 1s;
+}
+
+.grilla-input input {
+  height: 40px;
+  padding-block: 0;
+  padding-inline: 0;
+}
+
+.grilla-input button {
+  border: 0.15rem solid #004a2d;
+  background-color: #007814;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.5s;
+  margin-top: 1.8rem;
+}
+
+.grilla-input button:hover {
+  border: 0.15rem solid #00577d;
+  background-color: #00580a;
+}
+
+.grilla-input button.enlace_btn {
+  border: 0.15rem solid #0034f0;
+  background-color: #001f8d;
+}
+
+.grilla-input button.enlace_btn:hover {
+  border: 0.15rem solid #007db2;
+  background-color: #007089;
+}
+
+.grilla-input select,
+.grilla-input button {
+  height: 42px;
+}
+
+.grilla-input input::placeholder {
+  text-align: center;
+  font-weight: 300;
+  font-size: 0.9rem;
+  color: rgba(1, 1, 1, 0.6);
+}
+
+/* TEXTO CENTRADO */
+
+.text-center {
+  text-align: center;
+}
+
+/* TAMAÑOS DE TEXTO */
+
+.txt-size-1_1rem {
+  font-size: 1.1rem;
+}
+
+/* COLORES DE TEXTO */
+
+.text-color-dark {
+  color: #000;
+}
+
+.text-color-gray {
+  color: #3e3e3e;
+}
+
+.text-color-red {
+  color: rgb(194, 10, 0);
+}
+
+.text-color-green {
+  color: rgb(0, 133, 16);
+}
+
+.text-color-darkblue {
+  color: rgb(0, 27, 76);
+}
+
+.text-color-blue {
+  color: rgb(1 83 168);
+}
+
+/* COLORES DE BOTONES */
+
+.btn-color-blue {
+  background-color: #083369f0 !important;
+}
+
+/* TAMAÑO DE TEXTOS */
+
+.titulo_seccion {
+  font-size: 2rem;
+  animation: moveto_right 1s;
+}
+
+/* CAJA DE FORMULARIO */
+
+.form-caja {
+  padding: 1.5rem;
+}
+
+/* CAJA DE IMAGEN */
+
+.imagen_caja {
+  text-align: center;
+}
+
+/* ESTILOS PARA ENLACES <A> HREF */
+
+.enlaces_caja {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.enlaces_caja a {
+  color: #fff;
+  text-decoration: none;
+  text-align: center;
+  padding-top: 0.35rem;
+  padding-bottom: 0.35rem;
+  transition: all 1s;
+  font-size: 0.9rem;
+}
+
+.enlaces_caja a:hover {
+  text-shadow: -1px 1px 4px #fffcaa;
+}
+
+.enlaces_caja:not(:hover) {
+  transition: 0.5s;
+}
+
+/* ESTILOS PARA BOTON TYPE BUTTON */
+
+.boton-enlace {
+  border: 0.15rem solid #4b86fc;
+  background-color: #0242c3;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.5s;
+  min-width: 280px;
+  text-align: center;
+  height: 40px;
+  padding: 1rem;
+  animation: opacity_g 1s;
+}
+
+.grilla-input .boton-enlace {
+  border: 0.15rem solid #4b86fc;
+  background-color: #0242c3;
+  width: 100%;
+  display: block;
+  height: 42px;
+}
+
+.boton-enlace:hover {
+  border: 0.15rem solid #00fbff;
+  background-color: #002266;
+}
+
+/* ESTILOS PERSONALIZADOS PARA TABLAS */
+
+.tabla_moderna {
+  width: 100%;
+  overflow-x: auto;
+
+  border-collapse: collapse;
+
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+
+  animation: opacity_g 1s;
+}
+
+.tabla_moderna thead tr {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.8);
+  background-color: rgba(25, 25, 25, 0.6);
+  color: #fff;
+}
+
+.tabla_moderna thead th {
+  padding: 0.6rem;
+}
+
+.tabla_moderna tbody td {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.tabla_moderna tbody tr:nth-child(even) {
+  background-color: rgba(69, 69, 69, 0.1);
+}
+
+.tabla_moderna tbody tr:nth-child(odd) {
+  background-color: rgba(152, 152, 152, 0.1);
+}
+
+/** IMAGENES DE PRODUCTOS **/
+
+.imagen-chaufa {
+  content: url("../media/images/productos/arroz-chaufa.jpg");
+}
+
+.imagen-arrozp {
+  content: url("../media/images/productos/arroz-con-pollo.jpg");
+}
+
+.imagen-lomosl {
+  content: url("../media/images/productos/lomo-saltado.jpg");
+}
+
+.imagen-bistec {
+  content: url("../media/images/productos/bisteck-alo-pobre.jpg");
+}
+
+.imagen-pollob {
+  content: url("../media/images/productos/pollo-broaster.jpg");
+}
+
+.imagen-causap {
+  content: url("../media/images/productos/causa-de-pollo.jpg");
+}
+
+.imagen-ajigal {
+  content: url("../media/images/productos/aji-de-gallina.jpg");
+}
+
+.imagen-estofa {
+  content: url("../media/images/productos/estofado-de-pollo.jpg");
+}
+
+.imagen-picant {
+  content: url("../media/images/productos/picante-de-carne.jpg");
+}
+
+.imagen-polloh {
+  content: url("../media/images/productos/pollo-al-horno.jpg");
+}
+
+/** ESTILOS DE INPUTS DE FORMULARIO **/
+
+input[type="number"] {
+  text-align: center;
+  border-radius: 5px;
+  border: 0.13rem solid rgba(0, 33, 141, 0.8);
+  padding: 0.3rem;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: #fff;
+  border: 2px solid #ccc;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-grid;
+  place-content: center;
+  border: 0.13rem solid rgba(0, 33, 141, 0.8);
+}
+
+input[type="checkbox"]:checked {
+  background-color: #003789;
+  border-color: #003789;
+}
+
+input[type="checkbox"]::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  transform: scale(0);
+  transition: 120ms transform ease-in-out;
+  box-shadow: inset 1em 1em white;
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+}
+
+input[type="checkbox"]:checked::before {
+  transform: scale(1);
+}
+
+/* ESTILOS DE FORMULARIOS E INPUTS - COLUMNAS*/
+
+.form-section {
+  background: #90c8fc;
+  background: linear-gradient(90deg,
+      rgb(209, 234, 250) 0%,
+      rgb(168, 220, 255) 50%,
+      rgb(155, 211, 249) 100%);
+  border-radius: 5px;
+  border: 2px solid rgba(0, 45, 118, 0.582);
+  box-shadow: #ccc 2px 3px 2px;
+  padding: 2.5rem;
+  animation: opacity_g 1s;
+}
+
+.form-column {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: start;
+  align-items: center;
+  width: 100%;
+}
+
+.input_form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1rem 1rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  margin-left: 1.5rem;
+  margin-right: 2.5rem;
+  align-items: center;
+  color: #000;
+}
+
+.input_form input {
+  border: 2px solid rgba(51, 51, 51, 0.6);
+  border-radius: 8px;
+  text-align: left;
+  font-size: 1rem;
+  min-height: 35px;
+  min-width: 350px;
+  padding-left: 1rem;
+  transition: all 0.5s;
+}
+
+.input_form input:hover {
+  border: 2px solid rgba(0, 139, 209, 0.6);
+  box-shadow: #8beeff 2px 3px 2px;
+}
+
+.input_form label {
+  font-size: 1.1rem;
+}
+
+.input_form h4 {
+  font-size: 1.4rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.input_form input::placeholder {
+  text-align: center;
+  font-weight: 300;
+  font-size: 1rem;
+  color: rgba(1, 1, 1, 0.6);
+}
+
+/*** CSS MODAL **/
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  animation: moveto_up 0.2s;
+  z-index: 500000;
+}
+
+.modal-contenido {
+  background: #838383;
+  background: linear-gradient(90deg, rgb(195 195 195) 0%, rgb(255 255 255) 50%, rgb(189 189 189) 100%);
+
+  color: rgba(0, 0, 0, 0.8);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  border: 2px solid rgba(18, 18, 18, 0.8);
+}
+
+span.cerrar {
+  cursor: pointer;
+  /*float: inline-end;*/
+  border: 1px solid rgba(0, 0, 0, 0.8);
+  padding: 0.25rem 0.5rem 0.25rem 0.5rem;
+  border-radius: 0.8rem;
+  background-color: #df3737f0;
+  color: #fff;
+  transition: all 0.5s;
+}
+
+.modal h1 {
+  font-size: 1.5rem;
+}
+
+.modal p {
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.modal img {
+  max-width: 180px;
+}
+
+.modal span.cerrar:hover {
+  background-color: #78005e;
+  text-shadow: -1px 1px 4px #f4f4f4;
+  border: 1px solid rgb(212, 0, 255);
+}
+
+.modal.hide-modal {
+  animation: opacity_invr 0.5s ease forwards;
+}
+
+.modal.show-modal {
+  display: flex;
+}
+
+/* ESTILOS PARA IMAGEN RESPONSIVA */
+
+div.imagen-responsiva {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+}
+
+div.imagen-responsiva img {
+  animation: opacity_g 0.5s;
+  width: 800px;
+}
+
+div.imagen-responsiva img.imgsrc-searching {
+  content: url("../media/images/sistema/img-search-sm-wtext.png");
+}
+
+div.imagen-responsiva img.d-none {
+  animation: opacity_invr 0.5s ease forwards;
+  display: none;
+}
+
+div.imagen-responsiva img.d-block {
+  display: block;
+}
+
+/* ANIMACIONES PERSONALIZADAS */
+
+.anim-movetoup {
+  animation: moveto_up 1s;
+}
+
+.anim-movetoup-05s {
+  animation: moveto_up 0.5s;
+}
+
+.anim-movetoup-03s {
+  animation: moveto_up 0.3s;
+}
+
+.anim-movetoup-025s {
+  animation: moveto_up 0.25s;
+}
+
+.anim-movetodown {
+  animation: moveto_down 1s;
+}
+
+.anim-movetodown-05s {
+  animation: moveto_down 0.5s;
+}
+
+.anim-movetodown-03s {
+  animation: moveto_down 0.3s;
+}
+
+.anim-movetodown-025s {
+  animation: moveto_down 0.25s;
+}
+
+.anim-opacityg {
+  animation: opacity_g 1s;
+}
+
+.anim-opacityg-075s {
+  animation: opacity_g 0.75s;
+}
+
+.anim-opacityg-05s {
+  animation: opacity_g 0.5s;
+}
+
+.anim-opacityg-03s {
+  animation: opacity_g 0.3s;
+}
+
+.anim-opacityg-025s {
+  animation: opacity_g 0.25s;
+}
+
+.loading-infinite {
+  animation: animacion_loading_v2 1s infinite;
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* OTRAS CLASES CSSS */
+
+.btn-pointer {
+  cursor: pointer;
+}
+
+.icon-close {
+  float: right;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.f-w-bold {
+  font-weight: bold;
+}
+
+.t-underline {
+  text-decoration: underline;
+}
