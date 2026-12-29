@@ -1,5 +1,17 @@
 /****** CSS GLOBAL - PARA TODAS LAS PAGINAS ******/
 
+/* COPYRIGHT */
+
+a.team-developer {
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.5s;
+}
+
+a.team-developer:hover {
+    text-shadow: 0px 0px 2px #b7ff00;
+}
+
 /*** ESTILOS DE COMPONENTES HTML ***/
 
 html {
@@ -163,6 +175,7 @@ header {
   color: #fff;
   animation: moveto_left 1s;
   font-family: "Segoe Script", "Lucida Handwriting", cursive;
+  cursor: pointer;
 }
 
 /****** HEADER - COTENEDOR SUPERIOR #2 - NAVEGACION WEB ******/
